@@ -25,11 +25,11 @@
 | [Softmax](https://github.com/onnx/onnx/blob/master/docs/Operators.md#softmax) | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | | | |
 
 Notes:
-1. Replace [GlobalAveragePool](https://github.com/onnx/onnx/blob/master/docs/Operators.md#GlobalAveragePool)
-2. **RELU6** of [TFLite Ops](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
-3. Include **CONV_2D** and **DEPTHWISE_CONV_2D** of [TFLite Ops](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
+1. [GlobalAveragePool](https://github.com/onnx/onnx/blob/master/docs/Operators.md#GlobalAveragePool) op of ONNX
+2. **RELU6** op of [TFLite](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
+3. **CONV_2D** and **DEPTHWISE_CONV_2D** op of [TFLite](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
 4. Ignore [Dropout](https://github.com/onnx/onnx/blob/master/docs/Operators.md#Dropout) op of ONNX
-5. **FULLY_CONNECTED** of [TFLite Ops](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
+5. **FULLY_CONNECTED** op of [TFLite](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
 6. Ignore **ImageScalar** op of ONNX
 7. Ignore **TFLite_Detection_PostProcess** op of TFLite
-8. **RESIZE_BILINEAR** of of [TFLite Ops](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
+8. **RESIZE_BILINEAR** op of [TFLite](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
