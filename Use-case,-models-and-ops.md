@@ -1,3 +1,12 @@
+## Use cases and networks
+| Use case | Network |
+|----------|--------|
+| Image classification | MobileNet, SqueezeNet, ResNet, Inception |
+| [Object/Person detection](https://webmachinelearning.github.io/webnn/#usecase-person-detection) | TinyYOLO, SSD |
+| [Semantic Segmentation](https://webmachinelearning.github.io/webnn/#usecase-segmentation) | DeepLab |
+| [Skeleton Detection](https://webmachinelearning.github.io/webnn/#usecase-skeleton-detection) | PoseNet |
+
+## Network/Models and ops
 | ONNX Op | MobileNetV2 ([ONNX](https://github.com/onnx/models/tree/master/models/image_classification/mobilenet)) | MobileNetV2 ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) | SqueezeNet1.1 ([ONNX](https://github.com/onnx/models/tree/master/models/image_classification/squeezenet)) [4] | SqueezeNet ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) | ResNet50V2 ([ONNX](https://github.com/onnx/models/tree/master/models/image_classification/resnet)) | InceptionV4 ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) | TinyYOLOV2 ([ONNX](https://github.com/onnx/models/tree/master/tiny_yolov2)) [6] | SSD MobileNetV1 ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) [7] | PoseNet ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) | DeepLabV3 ([TFLite](https://www.tensorflow.org/lite/guide/hosted_models)) |
 |---------|---------------------|-----------------------|---------------------|-----------------------|---------------------|-----------------------|--------------------|---------------------------|------------------|---------------------|
 | [Add](https://github.com/onnx/onnx/blob/master/docs/Operators.md#Add) | :heavy_check_mark: | :heavy_check_mark: | | | :heavy_check_mark: | | | | | :heavy_check_mark: |
