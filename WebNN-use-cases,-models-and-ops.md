@@ -33,3 +33,20 @@ Notes:
 6. Ignore **ImageScalar** op of ONNX
 7. Ignore **TFLite_Detection_PostProcess** op of TFLite
 8. **RESIZE_BILINEAR** op of [TFLite](https://www.tensorflow.org/lite/guide/ops_compatibility#tensorflow_lite_operations)
+
+## Covered TFLite ops
+| TFLite Op | ONNX Op |
+|-----------|------------------|
+| ADD | Add |
+| AVERAGE_POOL_2D | AveragePool |
+| CONCATENATION | Concat |
+| CONV_2D | Conv |
+| DEPTHWISE_CONV_2D | Conv |
+| FULLY_CONNECTED | Gemm |
+| LEAKY_RELU | LeakyRelu |
+| MAX_POOL_2D | MaxPool |
+| RELU | Relu |
+| RELU6 | Clip |
+| RESHAPE | Reshape |
+| RESIZE_BILINEAR | Resize |
+| SOFTMAX | Softmax |
