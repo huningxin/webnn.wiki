@@ -44,6 +44,7 @@ Notes:
 | DEPTHWISE_CONV_2D | Conv |
 | FULLY_CONNECTED | Gemm |
 | LEAKY_RELU | LeakyRelu |
+| LOGISTIC | Sigmoid |
 | MAX_POOL_2D | MaxPool |
 | RELU | Relu |
 | RELU6 | Clip |
